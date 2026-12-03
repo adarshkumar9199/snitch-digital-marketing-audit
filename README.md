@@ -9,8 +9,7 @@ This project reviews Snitch's public-facing digital journey across mobile websit
 ## Project files
 
 - [Interactive audit dashboard](./index.html) — key findings, charts, customer journey, recommendations and measurement plan.
-- [PDF presentation](./Snitch_Digital_Marketing_Audit.pdf) — 10-slide summary for quick review.
-- [Editable PowerPoint](./Snitch_Digital_Marketing_Audit.pptx) — editable version of the presentation.
+- The 10-slide PDF and editable PowerPoint were prepared separately; they are not currently stored in this GitHub repository.
 
 ## Executive summary
 
