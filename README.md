@@ -1,105 +1,104 @@
 # Snitch Digital Marketing Audit
 
-**Independent public-data audit | Prepared by Adarsh Kumar | 3 December 2026**
+**Prepared by:** Adarsh Kumar  
+**Audit snapshot:** 3 December 2026  
+**Project area:** Digital Marketing, Growth Strategy, CRO & Product Analytics  
+**Project type:** Independent public-data audit
 
-> **Audit question:** Snitch appears effective at earning attention. How well does the post-click experience support discovery, confidence and checkout?
+## Audit question
 
-This project reviews Snitch's public-facing digital journey across mobile website performance, checkout and returns, Instagram content, paid-ad visibility, search presence and selected competitors. It translates observations into a prioritized set of testable growth recommendations.
+Snitch appears effective at generating attention through social and creator-led content. How well does the post-click experience support product discovery, trust and checkout?
 
-## Project files
+This project reviews the public-facing customer journey across mobile website performance, product discovery, checkout and returns, Instagram content, paid-ad visibility, search presence and selected competitors. It turns observations into prioritized, testable recommendations.
 
-- [Interactive audit dashboard](./index.html) — key findings, charts, customer journey, recommendations and measurement plan.
-- The 10-slide PDF and editable PowerPoint were prepared separately; they are not currently stored in this GitHub repository.
+> **Evidence note:** This is a dated public-data snapshot, not an internal Snitch performance audit. No internal analytics, ad spend, customer-level data, or experiment results were available. Recommendations are hypotheses, not proven causes of conversion loss.
+
+## Explore the project
+
+- [Open the interactive audit dashboard](./index.html)
+- [Review methodology and limitations](#method-and-limitations)
+- [Review recommendations and 30-day action plan](#prioritized-recommendations)
 
 ## Executive summary
 
-1. **Attention and creator-led content are visible strengths.** The observed Instagram profile had approximately 1.4M followers; one sampled reel had 937K views. In the small content sample, creator/entertainment-led reels outperformed the sampled sale-led reel on views.
-2. **Mobile performance is a potential post-click weakness.** The PageSpeed Insights snapshot showed a mobile performance score of 43/100 and failed Core Web Vitals. The deck reports field LCP of 4.2 seconds; a much higher 30.5-second lab LCP came from a throttled low-end-device simulation and should not be used as the representative user experience.
-3. **Login and return-policy details may create decision friction.** The observed journey placed coupon access and checkout behind mobile-number login. The deck records a 7-day return window for most buyers and 30 days for SNITCH X members, subject to policy exclusions.
-4. **Brand search appears stronger than selected non-brand coverage.** In the observed Google results, Snitch appeared prominently for its brand query and in 3 of 5 first sponsored product positions for “korean pants men”; it was not seen among sponsored products for “oversized shirts for men” in that snapshot.
+1. **Attention:** The sampled public Instagram profile showed approximately 1.4M followers. The highest-viewed reel in the six-reel sample had approximately 937K views.
+2. **Mobile performance:** The recorded PageSpeed mobile performance score was 43/100. The audit snapshot recorded field LCP at 4.2 seconds and a failed Core Web Vitals assessment.
+3. **Checkout and trust:** The tested public journey showed login gates around coupons and checkout, while return-policy details required additional discovery.
 
-## Selected evidence snapshot
+These findings indicate potential opportunities to improve the experience after an ad click. They do not prove a conversion or revenue impact.
 
-| Area | Observation recorded in the audit | Interpretation / limitation |
-|---|---|---|
-| Instagram | ~1.4M followers; 2,821 posts | Public profile snapshot on 3 Dec 2026 |
-| Content sample | 937K-view top sampled reel; 6 reels and 4 posts reviewed | Small, non-random sample; not a full content-performance analysis |
-| Meta Ad Library | ~1.8K keyword-search results for “snitch” in India | Keyword-search total; may include ads from other pages and is not a count of unique Snitch campaigns |
-| Mobile website | PageSpeed mobile score 43/100; field LCP 4.2 s; CWV failed | Snapshot, not a controlled repeat test; lab LCP is separately labelled |
-| First load | Approx. 6.9 MB page weight in the recorded test | Test-environment dependent |
-| Checkout | Coupon and checkout flow observed behind mobile-number login | Interface/policy observation on the audit date |
-| Returns | 7 days for most buyers; 30 days for SNITCH X members | Exclusions and eligibility conditions apply; check live policy before acting |
-| Competitor snapshot | Bewakoof and The Souled Store compared on selected public metrics | Not a like-for-like audited market dataset |
+## Key findings
 
-All figures above are observations transcribed from the accompanying 10-slide audit and its public-source snapshot. They are not internal Snitch analytics.
+### Social and creator content
+- The Instagram review covered a small sample of four posts and six reels.
+- Entertainment and creator-led reels in the sample had higher observed views than the sampled sale/brand reels.
+- At least five of twelve recent grid posts appeared sale-led at the time of observation.
+- The sample is too small to generalize to all account content or infer causality.
 
-## Customer journey diagnosis
+### Mobile website
+- Recorded mobile PageSpeed score: 43/100.
+- Recorded accessibility score: 87/100.
+- Recorded best-practices score: 96/100.
+- Recorded SEO score: 100/100.
+- Field LCP snapshot: 4.2 seconds; Core Web Vitals assessment failed.
+- A separate 30.5-second lab LCP was recorded under a throttled slow-4G/low-end-phone simulation. The 4.2-second field figure is the representative real-user metric quoted in this audit.
 
-**Paid/social discovery → product page → bag → mobile login/OTP → payment**
+### Checkout and returns
+- The tested journey showed coupon access and checkout behind a mobile-number login.
+- The product-page return information was not immediately prominent in the observed journey.
+- These are observations from a limited public walkthrough, not evidence that users abandon because of these steps.
 
-Potential friction points identified:
+### Ads, search and competitors
+- Meta Ad Library keyword totals and Google Shopping placements are volatile snapshots.
+- Keyword result totals are not necessarily unique live campaigns and may include other pages.
+- Competitor metrics were collected from public profiles and search observations; methods and samples are not perfectly comparable.
 
-- Slow mobile loading can delay product discovery after an ad click.
-- A generic ad description or a mismatch between creative and landing page can weaken message continuity.
-- Collapsed return information may make policy discovery less immediate.
-- Coupon visibility after login can create an avoidable interruption before the user understands the offer.
-- A mobile-number login requirement before checkout may add effort for first-time visitors.
+## Prioritized recommendations
 
-These are UX hypotheses based on the observed journey, not measured causes of abandonment or revenue loss.
-
-## Recommendations
-
-| Priority | Recommendation | Why it matters | Suggested validation |
+| Priority | Recommendation | Why test it | Suggested measurement |
 |---|---|---|---|
-| P1 | Improve mobile speed: compress large images, remove unused JavaScript, preload the hero image | Reduce avoidable delay on high-intent landing sessions | Repeat PSI/Lighthouse tests; monitor field LCP, INP and CLS |
-| P1 | Show eligible coupons before login; defer OTP until it is required | Let shoppers understand the offer before an account step | A/B test coupon visibility and login timing |
-| P2 | Match ad copy/creative to the destination product or category page | Maintain message match from click to landing | Compare landing engagement and product-view rate by campaign |
-| P2 | Make return eligibility and exclusions easier to discover | Improve purchase confidence without changing policy | Usability test policy discovery; monitor return-related contacts and conversion |
-| P3 | Rebalance social content while retaining creator/entertainment formats | Build on formats that performed well in the observed sample | Use a larger, consistently sampled content cohort; compare reach and engagement rates |
+| P1 | Improve mobile speed | Reduce loading friction on paid landing traffic | Field LCP, INP, CLS, page weight |
+| P1 | Test a later login gate | Check whether earlier coupon visibility improves checkout progression | Bag-to-login, login-to-payment, checkout completion |
+| P2 | Match ad creative and landing page | Maintain message continuity after the click | Landing engagement, product-view rate, campaign conversion |
+| P2 | Make return-policy information easier to discover | Improve confidence before purchase | Policy engagement, return-related contacts, conversion by cohort |
+| P3 | Test a more balanced content mix | Evaluate creator/entertainment formats against sales-led posts | Reach, saves, shares, product clicks by format |
 
-Impact/effort ratings in the presentation are analyst estimates, not measured outcomes. Any return-window change should be a controlled business decision after margin, fraud, reverse-logistics and customer-support review.
+Impact and effort ratings are analyst estimates. No recommendations have been implemented in this project.
 
-## Measurement plan
+## 30-day validation roadmap
 
-**Website performance**
-- Field Core Web Vitals: LCP, INP and CLS
-- Page weight and mobile performance by landing-page template
-- Repeat tests under consistent device/network settings
+| Period | Workstream | Actions | Measurement |
+|---|---|---|---|
+| Week 1 | Mobile speed | Compress images, review unused JavaScript, preload the hero image, repeat PageSpeed tests consistently | Field LCP, INP, CLS |
+| Week 2 | Ads | Match creative, copy and landing page; test product/category deep links | Landing engagement, product-view rate |
+| Week 3 | Checkout | Test coupon visibility before login and a later OTP prompt | Checkout completion, payment success |
+| Week 4 | Trust and content | Improve return-policy discoverability; run a structured content-format test | Return-related contacts, engagement by format |
 
-**Acquisition and landing pages**
-- Ad-to-landing message match
-- Landing-page engagement and product-view rate
-- Cost per engaged landing session, where campaign data is available
+All targets should be finalized with first-party data and operational teams before implementation.
 
-**Checkout**
-- Bag-to-login and login-to-payment progression
-- Coupon discovery and redemption
-- Checkout completion and payment success
-- First-time vs returning-customer performance
+## Project files
 
-**Trust and content**
-- Return-policy discovery and return-related support contacts
-- Content reach, views, saves, shares and engagement rate by format
-- Creator-led vs sale-led content on comparable posting windows
+| File | Purpose |
+|---|---|
+| index.html | Responsive interactive dashboard with public snapshot metrics, journey map, recommendations and measurement plan |
+| README.md | Project context, findings, recommendations, methodology and limitations |
 
-## 30-day action outline
+The PDF and editable PowerPoint versions are maintained separately in the project owner's ChatGPT Library. They are not stored in this GitHub repository at present; the dashboard therefore does not link to missing repository assets.
 
-- **Week 1 — Performance:** establish repeatable mobile baseline; compress images and audit unused JavaScript.
-- **Week 2 — Acquisition:** audit ad-to-page message match; test campaign-specific copy and deep links.
-- **Week 3 — Checkout:** prototype pre-login coupon visibility and later OTP; define experiment guardrails.
-- **Week 4 — Trust and content:** improve return-policy discoverability; plan a larger content sample and creator-format tests.
+## Method and limitations
 
-## Methodology, sources and limitations
+- Public sources reviewed included the Snitch website and policy/checkout journey, PageSpeed Insights, Instagram, Meta Ad Library, Google Search and selected competitor public profiles/policies.
+- Observations were recorded on 3 December 2026. This is a one-day snapshot and may become stale.
+- Instagram analysis covers only four posts and six reels. Do not generalize it to the entire account.
+- Ad Library keyword totals may include other pages' ads; competitor totals are not necessarily comparable.
+- Return-policy details have eligibility rules and exclusions. Verify current terms on official sites before relying on them.
+- No internal Snitch analytics, ad spend, customer-level data or experiment outcomes were available.
+- No conversion lift, revenue impact, or causal effect is claimed.
 
-- Public sources and tools recorded in the deck: Snitch website and return-policy/checkout journey, Google PageSpeed Insights, Instagram profile/posts/reels, Meta Ad Library, Google Search, and competitor public profiles/policies.
-- Observation date: **3 December 2026**. This is a one-day snapshot; search rankings, ad-library results, follower counts, page performance and policies can change.
-- The Instagram sample is limited to 4 posts and 6 reels. Treat the observed pattern as directional, not proof of content causality.
-- Meta Ad Library totals are keyword-search results and may include other pages' ads. Competitor totals are not necessarily directly comparable.
-- The deck notes that Dennison's 100-day return window carries a ₹99 fee and excludes promotional orders; older pages may show different terms. Verify all competitor policies directly before publication or decision-making.
-- Press-reported revenue/funding references are secondary reporting and are not independently audited in this project.
-- No access to Snitch's internal analytics, campaign spend, conversion funnel, customer-level data or experiment results was used.
-- Recommendations and impact/effort ratings are hypotheses for validation. No changes were implemented and no business lift is claimed.
+## Interview explanation
+
+"I audited Snitch's public digital journey from social discovery to mobile checkout. I reviewed a small sample of Instagram content, mobile PageSpeed performance, the public product and checkout flow, return-policy discoverability, ad visibility and selected competitors. I then prioritized testable improvements around mobile speed, login friction, ad-to-landing-page consistency and trust. Since I did not have internal analytics, I treated the recommendations as hypotheses and proposed the metrics needed to validate them."
 
 ## Disclaimer
 
-This is an independent educational portfolio project. It is not commissioned, affiliated with or endorsed by Snitch. Brand names and trademarks belong to their respective owners.
+This is an independent educational portfolio project. It is not commissioned by, affiliated with, endorsed by, or based on confidential information from Snitch. Brand names and trademarks belong to their respective owners.
